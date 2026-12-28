@@ -1,30 +1,100 @@
+
 <h1 align="center">Hi 👋, I'm Varshitha Kumba Somanathan</h1>
-<h3 align="center">A passionate FullStack developer from India</h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=varshitha2603&label=Profile%20views&color=0e75b6&style=flat" alt="varshitha2603" /> </p>
+<h3 align="center">A Passionate Quality Analyst | Manual Tester</h3>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=varshitha2603" alt="varshitha2603" /></a> </p>
-
-- 🔭 I’m currently working on [https://github.com/Harisdckap/croom.git](https://github.com/Harisdckap/croom.git)
-
-- 🌱 I’m currently learning **BackEnd, Laravel**
-
-- 💬 Ask me about **FullStack**
-
-- 📫 How to reach me **varshithaksdckap@gmail.com**
-
-<h3 align="left">Connect with me:</h3>
 <p align="left">
-<a href="https://linkedin.com/in/varshitha k s" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="varshitha k s" height="30" width="40" /></a>
-<a href="https://instagram.com/k_s_varshitha" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="k_s_varshitha" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/varshitha k s" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="varshitha k s" height="30" width="40" /></a>
+  <img src="https://komarev.com/ghpvc/?username=varshitha2603&label=Profile%20views&color=0e75b6&style=flat" alt="varshitha2603" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://canvasjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/Hardik0307/Hardik0307/master/assets/canvasjs-charts.svg" alt="canvasjs" width="40" height="40"/> </a> <a href="https://www.chartjs.org" target="_blank" rel="noreferrer"> <img src="https://www.chartjs.org/media/logo-title.svg" alt="chartjs" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> </p>
+<h3 align="left">👩‍💻 About Me:</h3>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=varshitha2603&show_icons=true&locale=en&layout=compact" alt="varshitha2603" /></p>
+<p>
+  I'm a <b>Quality Analyst with 1 year and 8 months of experience</b> in software testing, specializing in manual testing of eCommerce applications.
+</p>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=varshitha2603&show_icons=true&locale=en" alt="varshitha2603" /></p>
+<ul>
+  <li>🔍 Experienced in Functional, Regression, Integration, Cross-Browser, Responsive, and End-to-End Testing.</li>
+  <li>🛒 Hands-on experience in testing Magento-based eCommerce applications.</li>
+  <li>🔗 Experienced in validating integrations with DCKAP Integrator and P21 ERP.</li>
+  <li>🧪 Skilled in testing customer accounts, product listings, pricing, shopping carts, checkout, and order management.</li>
+  <li>📝 Experienced in creating and maintaining test cases, identifying defects, reporting bugs, and retesting fixes.</li>
+  <li>🚀 Experienced in supporting UAT and production validation.</li>
+  <li>🤖 Currently learning Automation Testing and AI-powered Testing Tools.</li>
+  <li>💡 Passionate about continuous learning, problem-solving, and delivering high-quality applications.</li>
+</ul>
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=varshitha2603&" alt="varshitha2603" /></p>
+<h3 align="left">🛠️ Testing Skills:</h3>
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Manual%20Testing-0A66C2?style=for-the-badge" alt="Manual Testing" />
+  <img src="https://img.shields.io/badge/Functional%20Testing-2E8B57?style=for-the-badge" alt="Functional Testing" />
+  <img src="https://img.shields.io/badge/Regression%20Testing-6A5ACD?style=for-the-badge" alt="Regression Testing" />
+  <img src="https://img.shields.io/badge/Integration%20Testing-FF8C00?style=for-the-badge" alt="Integration Testing" />
+  <img src="https://img.shields.io/badge/End--to--End%20Testing-008B8B?style=for-the-badge" alt="E2E Testing" />
+  <img src="https://img.shields.io/badge/Cross--Browser%20Testing-4682B4?style=for-the-badge" alt="Cross Browser Testing" />
+  <img src="https://img.shields.io/badge/Responsive%20Testing-9370DB?style=for-the-badge" alt="Responsive Testing" />
+  <img src="https://img.shields.io/badge/UAT-228B22?style=for-the-badge" alt="UAT" />
+</p>
+
+<h3 align="left">💻 Technologies & Tools:</h3>
+
+<p align="left">
+  <a href="https://www.adobe.com/products/magento.html" target="_blank">
+    <img src="https://img.shields.io/badge/Magento%202-EE672F?style=for-the-badge&logo=magento&logoColor=white" alt="Magento 2" />
+  </a>
+  <a href="https://www.dckap.com/" target="_blank">
+    <img src="https://img.shields.io/badge/DCKAP%20Integrator-0052CC?style=for-the-badge" alt="DCKAP Integrator" />
+  </a>
+  <a href="https://www.microsoft.com/en-us/dynamics-365" target="_blank">
+    <img src="https://img.shields.io/badge/P21%20ERP-0078D4?style=for-the-badge" alt="P21 ERP" />
+  </a>
+  <a href="https://jmeter.apache.org/" target="_blank">
+    <img src="https://img.shields.io/badge/Apache%20JMeter-D22128?style=for-the-badge&logo=apachejmeter&logoColor=white" alt="JMeter" />
+  </a>
+  <a href="https://www.postman.com/" target="_blank">
+    <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
+  </a>
+  <a href="https://git-scm.com/" target="_blank">
+    <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  </a>
+  <a href="https://github.com/" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+</p>
+
+<h3 align="left">🌱 Currently Learning:</h3>
+
+<ul>
+  <li>Automation Testing</li>
+  <li>AI-Powered Testing Tools</li>
+  <li>Test Automation Frameworks</li>
+  <li>Advanced Software Testing Techniques</li>
+</ul>
+
+<h3 align="left">🎯 My Goal:</h3>
+
+<p>
+  To continuously improve my software testing knowledge, explore modern testing technologies, and contribute to delivering reliable, efficient, and user-friendly software applications.
+</p>
+
+<h3 align="left">📫 Connect with Me:</h3>
+
+<p align="left">
+  <a href="https://linkedin.com/in/varshitha k s" target="_blank">
+    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" />
+  </a>
+  <a href="https://instagram.com/k_s_varshitha" target="_blank">
+    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="Instagram" height="30" width="40" />
+  </a>
+</p>
+
+<h3 align="center">💙 Thank You for Visiting My Profile!</h3>
+
+<p align="center">
+  <i>"Quality is never an accident; it is always the result of intelligent effort."</i>
+</p>
+
+<p align="center">
+  ⭐ Feel free to explore my repositories and connect with me!
+</p>
