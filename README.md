@@ -81,20 +81,10 @@
 <h3 align="left">📫 Connect with Me:</h3>
 
 <p align="left">
-  <a href="https://linkedin.com/in/varshitha k s" target="_blank">
+  <a href="https://www.linkedin.com/in/varshithaksc/" target="_blank">
     <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" />
   </a>
   <a href="https://instagram.com/k_s_varshitha" target="_blank">
     <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="Instagram" height="30" width="40" />
   </a>
-</p>
-
-<h3 align="center">💙 Thank You for Visiting My Profile!</h3>
-
-<p align="center">
-  <i>"Quality is never an accident; it is always the result of intelligent effort."</i>
-</p>
-
-<p align="center">
-  ⭐ Feel free to explore my repositories and connect with me!
 </p>
