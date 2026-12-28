@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Varshitha Kumba Somanathan</h1>
+<!-- <h1 align="center">Hi 👋, I'm Varshitha Kumba Somanathan</h1>
 <h3 align="center">A passionate FullStack developer from India</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=varshitha2603&label=Profile%20views&color=0e75b6&style=flat" alt="varshitha2603" /> </p>
@@ -27,4 +27,59 @@
 
 <p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=varshitha2603&show_icons=true&locale=en" alt="varshitha2603" /></p>
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=varshitha2603&" alt="varshitha2603" /></p>
+<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=varshitha2603&" alt="varshitha2603" /></p> -->
+
+
+
+# Hi there! 👋 I'm a Quality Analyst
+
+### 👩‍💻 About Me
+
+I'm a **Quality Analyst with 1 year and 8 months of experience** in software testing, specializing in manual testing of eCommerce applications.
+
+- 🔍 Experienced in **Functional, Regression, Integration, Cross-Browser, Responsive, and End-to-End Testing**.
+- 🛒 Hands-on experience testing **Magento-based eCommerce applications**.
+- 🔗 Worked with **DCKAP Integrator and P21 ERP** integrations.
+- 🧪 Experienced in testing customer accounts, product listings, pricing, shopping carts, checkout processes, order management, and overall website functionality.
+- 📝 Skilled in creating and maintaining test cases, identifying and reporting defects, defect retesting, and supporting UAT and production validation.
+- 🤖 Currently expanding my knowledge of **Automation Testing and AI-powered Testing Tools** to improve testing efficiency and coverage.
+- 🚀 Passionate about continuous learning, problem-solving, and delivering reliable, high-quality, user-friendly applications.
+
+### 🛠️ Skills & Expertise
+
+**Testing Skills**
+- Manual Testing
+- Functional Testing
+- Regression Testing
+- Integration Testing
+- End-to-End Testing
+- Cross-Browser Testing
+- Responsive Testing
+- User Acceptance Testing (UAT)
+- Production Validation
+- Defect Tracking & Reporting
+- Test Case Design & Execution
+
+**Domain Knowledge**
+- eCommerce Application Testing
+- Magento 2
+- DCKAP Integrator
+- P21 ERP
+- Shopping Cart & Checkout
+- Order Management
+- Product & Pricing Validation
+
+**Currently Learning**
+- Automation Testing
+- AI-powered Testing Tools
+- Test Automation Frameworks
+
+### 🎯 Career Objective
+
+To continuously enhance my software testing skills, explore modern testing technologies, and contribute to delivering reliable, efficient, and high-quality software applications.
+
+### 📫 Let's Connect!
+
+I'm always interested in learning, collaborating, and connecting with professionals in the software testing and QA community.
+
+**Thank you for visiting my GitHub profile!** 😊
